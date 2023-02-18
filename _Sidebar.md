@@ -32,6 +32,6 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Flexible Modal Window]]<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Tool Tips]]<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Cursor Manager]]<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Views and States]]<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[States and Views]]<br>
 
 </details>
