@@ -6,7 +6,7 @@ The console tab of the Developer Console shows the Logs that Unity would show in
 <img src="https://user-images.githubusercontent.com/43639001/219883797-bed020af-714f-4724-aa5a-80be7b89221b.png">
 </p>
 
-## Options
+## Sections
 
 ### Pin Log Count
 
