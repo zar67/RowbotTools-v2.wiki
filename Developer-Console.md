@@ -14,3 +14,8 @@ The Developer Console is a tool useful for debugging and testing while in Builds
 <p align="center">
 [[States and Views]] | [[Tab System]]
 </p>
+
+## System Structure
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/43639001/219885084-c1f455ce-16bd-4063-a80c-76c3eeec0888.png">
+</p>
