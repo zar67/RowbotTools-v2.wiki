@@ -8,7 +8,7 @@
 <summary>[[Editor Tools]]</summary>
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Conditional Field Attribute]]<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Read Only Attribute]]<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Read Only Field Attribute]]<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[String Identifier Field]]<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[GUI Table]]<br>
 
