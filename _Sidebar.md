@@ -2,6 +2,8 @@
 [[Home]]
 
 ## Systems
+[[Logger]]
+
 [[Developer Console]]
 
 <details open>
