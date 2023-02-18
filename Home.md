@@ -22,4 +22,4 @@ Welcome to the RowbotTools Wiki! Rowbot Tools is a set of tools to aid game deve
     * [[Flexible Modal Window]]
     * [[Tool Tips]]
     * [[Cursor Manager]]
-    * [[Views and States]]
+    * [[States and Views]]
