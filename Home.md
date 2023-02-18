@@ -5,6 +5,7 @@ Welcome to the RowbotTools Wiki! Rowbot Tools is a set of tools to aid game deve
 ## Installation
 
 ## Systems
+* [[Logger]]
 * [[Developer Console]]
 * [[Editor Tools]]
     * [[Conditional Field Attribute]]
