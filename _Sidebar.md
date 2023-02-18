@@ -33,6 +33,5 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Tool Tips]]<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Cursor Manager]]<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Views and States]]<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Transitions]]<br>
 
 </details>
