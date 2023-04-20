@@ -22,4 +22,4 @@ Services can be accessed by the static GetService<T>() function in the ServicesM
 
 These Services are added by the RowbotTools Core package and will always be enabled. In the inspector you cannot turn these off as they are required for parts of the Core Package. 
 
-- [[Addressables Services]]
+- [[Addressables Service]]
