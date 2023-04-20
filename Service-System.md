@@ -1,6 +1,6 @@
 ## Description
 
-Services provide a static place to put essential data and logic for your project. Services are accessable anywhere and persist between scenes. Data in Services does not persist between instances of the project.
+Services provide a static place to put essential data and logic for your project. Services are accessable anywhere and persist between scenes. Services does not persist between instances of the project.
 
 ## Setup
 
