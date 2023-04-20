@@ -1,12 +1,20 @@
 ## General
 [[Home]]
 
-## Systems
+## [[Core]]
+
 [[Logger]]
+
+<details>
+<summary>[[Service System]]</summary>
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Addressables Service]]<br>
+
+</details>
 
 [[Developer Console]]
 
-<details open>
+<details>
 <summary>[[Editor Tools]]</summary>
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Conditional Field Attribute]]<br>
@@ -16,24 +24,29 @@
 
 </details>
 
-[[Saving and Loading]]
+<details>
+<summary>[[Utilities]]</summary>
 
-[[Localisation]]
-
-[[Events]]
-
-[[Timer]]
-
-[[Scene Manager]]
-
-<details open>
-<summary>[[UI]]</summary>
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Flexible Grid Layout]]<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Tab System]]<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Flexible Modal Window]]<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Tool Tips]]<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Cursor Manager]]<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[States and Views]]<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Events]]<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Timer]]<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Scene Manager]]<br>
 
 </details>
+
+## [[Saving System]]
+
+## [[Localisation]]
+
+## [[UI]]
+
+[[Flexible Grid Layout]]
+
+[[Tab System]]
+
+[[Flexible Modal Window]]
+
+[[Tool Tips]]
+
+[[Cursor Manager]]
+
+[[States and Views]]
