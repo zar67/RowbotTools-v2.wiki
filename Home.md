@@ -16,6 +16,7 @@ Welcome to the RowbotTools Wiki! Rowbot Tools is a set of tools to aid game deve
 * [[Localisation]]
 * [[Events]]
 * [[Timer]]
+* [[Service System]]
 * [[Scene Manager]]
 * [[UI]]
     * [[Flexible Grid Layout]]
