@@ -6,7 +6,7 @@ Services provide a static place to put essential data and logic for your project
 
 To setup the Services, add the ServicesManager script to your Boot scene. When the project is played, the Services will be created and initialized. 
 
-Whenever a new Service is created, you will need to go to your Boot scene and enable the Service by making sure the checkbox is ticked. If you don't do this, the Service will not be created or initialized. 
+On Awake the ServicesManager script checks for all types derived from Service, so you do not need to do any more that create and populate the script.
 
 ## System Structure
 
