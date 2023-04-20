@@ -1,6 +1,6 @@
 ## Description
 
-The Developer Console is a tool useful for debugging and testing while in Builds. There are four sections to the developer console:
+The Developer Console is a tool useful for debugging and testing. It works while in the Unity Editor and also in Builds. There are four sections to the developer console:
 
 <p align="center">
 [[Console]] | [[Options]] | [[System Information]] | [[Profiler]]
