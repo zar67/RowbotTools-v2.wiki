@@ -4,6 +4,12 @@ Welcome to the RowbotTools Wiki! Rowbot Tools is a set of tools to aid game deve
 
 ## Installation
 
+The RowbotTools Core package is required in order to use any other other RowbotTools packages, download and add this into your Unity project before adding any other packages.
+
+You can add any of the additional packages by downloading the package and opening it with your Unity project open. 
+
+Alternatively you can open the package manager and link to a package on GitHub, referencing the URL of the package you want to add.
+
 ## Packages and Systems
 * [[Core]]
     * [[Logger]]
