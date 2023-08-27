@@ -21,6 +21,7 @@ Alternatively you can open the package manager and link to a package on GitHub, 
         * [[Conditional Field Attribute]]
         * [[Read Only Field Attribute]]
         * [[String Identifier Field]]
+        * [[Serializable Dictionary]]
         * [[GUI Table]]
     * [[Utilities]]
         * [[Events]]
