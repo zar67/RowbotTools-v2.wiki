@@ -31,6 +31,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Timer]]<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Scene Manager]]<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Auto Disable Layout]]<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[GameObject Extensions]]<br>
 
 </details>
 
