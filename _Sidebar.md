@@ -30,13 +30,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Events]]<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Timer]]<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Scene Manager]]<br>
-
-</details>
-
-<details>
-<summary>[[Component Extensions]]</summary>
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Layout Group Auto Disable]]<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Auto Disable Layout]]<br>
 
 </details>
 
