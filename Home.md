@@ -13,6 +13,7 @@ Alternatively you can open the package manager and link to a package on GitHub, 
 ## Packages and Systems
 * [[Core]]
     * [[Logger]]
+    * [[Input System]]
     * [[Service System]]
         * [[Addressables Service]]
     * [[Developer Console]]
