@@ -19,3 +19,4 @@ The Core package is the base package required for any of the RowbotTools package
     * [[Timer]]
     * [[Scene Manager]]
     * [[Auto Disable Layout]]
+    * [[GameObject Extensions]]
