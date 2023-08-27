@@ -1,5 +1,8 @@
 The Core package is the base package required for any of the RowbotTools packages. This package can be used on it's own, but must be installed in order to use the other RowbotTools packages.
 
+## Dependencies
+* com.unity.addressables: [Unity Documentation](https://docs.unity3d.com/Packages/com.unity.addressables@1.21/manual/index.html)
+
 ## Systems
 * [[Logger]]
 * [[Service System]]
