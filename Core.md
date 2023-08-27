@@ -5,6 +5,7 @@ The Core package is the base package required for any of the RowbotTools package
 
 ## Systems
 * [[Logger]]
+* [[Input System]]
 * [[Service System]]
     * [[Addressables Service]]
 * [[Developer Console]]
