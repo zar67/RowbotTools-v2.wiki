@@ -20,6 +20,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Conditional Field Attribute]]<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Read Only Field Attribute]]<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[String Identifier Field]]<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Serializable Dictionary]]<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[GUI Table]]<br>
 
 </details>
