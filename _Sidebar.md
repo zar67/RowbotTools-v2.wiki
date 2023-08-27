@@ -33,6 +33,13 @@
 
 </details>
 
+<details>
+<summary>[[Component Extensions]]</summary>
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Layout Group Auto Disable]]<br>
+
+</details>
+
 ## [[Saving System]]
 
 ## [[Localisation]]
