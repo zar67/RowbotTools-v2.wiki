@@ -26,6 +26,8 @@ Alternatively you can open the package manager and link to a package on GitHub, 
         * [[Events]]
         * [[Timer]]
         * [[Scene Manager]]
+    * [[Component Extensions]]
+        * [[Layout Group Auto Disable]]
 * [[Saving System]]
 * [[Localisation]]
 * [[UI]]
