@@ -27,7 +27,7 @@ Alternatively you can open the package manager and link to a package on GitHub, 
         * [[Timer]]
         * [[Scene Manager]]
         * [[Auto Disable Layout]]
-        * [[GameObject Extensions]]
+        * [[Extension Methods]]
 * [[Saving System]]
 * [[Localisation]]
 * [[UI]]
