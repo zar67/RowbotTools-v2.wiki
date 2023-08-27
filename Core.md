@@ -13,6 +13,7 @@ The Core package is the base package required for any of the RowbotTools package
     * [[Conditional Field Attribute]]
     * [[Read Only Field Attribute]]
     * [[String Identifier Field]]
+    * [[Serializable Dictionary]]
     * [[GUI Table]]
 * [[Utilities]]
     * [[Events]]
