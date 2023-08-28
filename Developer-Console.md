@@ -28,6 +28,16 @@ The ConsoleTabDisplay handles subscribing to the logMessageReceived event from U
 
 The ConsoleLogDisplay class handles the display for each log, and handles firing of the OnLogDisplayClicked event. 
 
+### Options Tab
+
+The OptionsDisplayTab handles the correct storing of the different Option types and adding Options to the Tab. The AddOption call comes from the AddOption function in the DeveloperConsoleService. 
+
+The OptionCategory class contains a number of Options and handles a toggle to display of hide the cateogry. If an Option is not given a cateogry when it is created, it will be placed in the 'Default' category, that persists at the top of the Options Tab list.
+
+An Option is the base class for each option. Each Option type that dervives from Option needs it's own OptionData class as well. The OptionData class is what is used to populate the Option display and handle any subscriptions to the Option's events. Each new Option type also need to have a prefab set in the OptionTabsDisplay inspector. If this is not done, the option will not be able to be added to the Options Tab. 
+
+The default Option types that come with the package are: Input, Action, Text and Toggle. Adding new Option types is as simple as creating the Option, OptionData scripts, creating the Prefab for the option and setting that Prefab in the corresponding field in the OptionsTabDisplay inspector.
+
 <p align="center">
   <img src="https://user-images.githubusercontent.com/43639001/219885084-c1f455ce-16bd-4063-a80c-76c3eeec0888.png">
 </p>
