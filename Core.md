@@ -8,6 +8,7 @@ The Core package is the base package required for any of the RowbotTools package
 * [[Input System]]
 * [[Service System]]
     * [[Addressables Service]]
+    * [[Developer Console Service]]
 * [[Developer Console]]
 * [[Editor Tools]]
     * [[Conditional Field Attribute]]
