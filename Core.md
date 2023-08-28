@@ -19,5 +19,6 @@ The Core package is the base package required for any of the RowbotTools package
     * [[Events]]
     * [[Timer]]
     * [[Scene Manager]]
+    * [[Dockable Window]]
     * [[Auto Disable Layout]]
     * [[Extension Methods]]
