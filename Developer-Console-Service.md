@@ -3,6 +3,7 @@
 A Service providing a way to easily reference the Developer Console and perform the following functions:
 
 * **AddOption** - Add a new Option to the Options tab.
+* **RemoveOption** - Remove an Option from the Options tab.
 
 ## Setup
 
