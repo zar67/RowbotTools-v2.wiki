@@ -27,6 +27,7 @@ Alternatively you can open the package manager and link to a package on GitHub, 
         * [[Events]]
         * [[Timer]]
         * [[Scene Manager]]
+        * [[Dockable Window]]
         * [[Auto Disable Layout]]
         * [[Extension Methods]]
 * [[Saving System]]
