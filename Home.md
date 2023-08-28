@@ -16,6 +16,7 @@ Alternatively you can open the package manager and link to a package on GitHub, 
     * [[Input System]]
     * [[Service System]]
         * [[Addressables Service]]
+        * [[Developer Console Service]]
     * [[Developer Console]]
     * [[Editor Tools]]
         * [[Conditional Field Attribute]]
