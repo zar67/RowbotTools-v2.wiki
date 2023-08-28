@@ -1,7 +1,9 @@
 ## String Extensions
 
-**CopyToClipboard** - This method copies the string to the clipboard.
+**CopyToClipboard** - Copies the string to the clipboard.
+
+**SplitCamelCase** - Splits the given camcel case string into separate words.
 
 ## Transform Extensions
 
-**DestroyAllChildren** - This method destroys all the childen of the transform.
+**DestroyAllChildren** - Destroys all the childen of the transform.
